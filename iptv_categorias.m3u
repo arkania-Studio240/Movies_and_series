@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Bolivia" tvg-logo="https://flagcdn.com/w160/bo.png" group-title="🌎 Latinoamérica",🇧🇴 Bolivia — lista pública
+https://iptv-org.github.io/iptv/countries/bo.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Brasil" tvg-logo="https://flagcdn.com/w160/br.png" group-title="🌎 Latinoamérica",🇧🇷 Brasil — lista pública
+https://iptv-org.github.io/iptv/countries/br.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Colombia" tvg-logo="https://flagcdn.com/w160/co.png" group-title="🌎 Latinoamérica",🇨🇴 Colombia — lista pública
+https://iptv-org.github.io/iptv/countries/co.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Cuba" tvg-logo="https://flagcdn.com/w160/cu.png" group-title="🌎 Latinoamérica",🇨🇺 Cuba — lista pública
+https://iptv-org.github.io/iptv/countries/cu.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Ecuador" tvg-logo="https://flagcdn.com/w160/ec.png" group-title="🌎 Latinoamérica",🇪🇨 Ecuador — lista pública
+https://iptv-org.github.io/iptv/countries/ec.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Guatemala" tvg-logo="https://flagcdn.com/w160/gt.png" group-title="🌎 Latinoamérica",🇬🇹 Guatemala — lista pública
+https://iptv-org.github.io/iptv/countries/gt.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Honduras" tvg-logo="https://flagcdn.com/w160/hn.png" group-title="🌎 Latinoamérica",🇭🇳 Honduras — lista pública
+https://iptv-org.github.io/iptv/countries/hn.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Haití" tvg-logo="https://flagcdn.com/w160/ht.png" group-title="🌎 Latinoamérica",🇭🇹 Haití — lista pública
+https://iptv-org.github.io/iptv/countries/ht.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Nicaragua" tvg-logo="https://flagcdn.com/w160/ni.png" group-title="🌎 Latinoamérica",🇳🇮 Nicaragua — lista pública
+https://iptv-org.github.io/iptv/countries/ni.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Panamá" tvg-logo="https://flagcdn.com/w160/pa.png" group-title="🌎 Latinoamérica",🇵🇦 Panamá — lista pública
+https://iptv-org.github.io/iptv/countries/pa.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Perú" tvg-logo="https://flagcdn.com/w160/pe.png" group-title="🌎 Latinoamérica",🇵🇪 Perú — lista pública
+https://iptv-org.github.io/iptv/countries/pe.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Puerto Rico" tvg-logo="https://flagcdn.com/w160/pr.png" group-title="🌎 Latinoamérica",🇵🇷 Puerto Rico — lista pública
+https://iptv-org.github.io/iptv/countries/pr.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Paraguay" tvg-logo="https://flagcdn.com/w160/py.png" group-title="🌎 Latinoamérica",🇵🇾 Paraguay — lista pública
+https://iptv-org.github.io/iptv/countries/py.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Uruguay" tvg-logo="https://flagcdn.com/w160/uy.png" group-title="🌎 Latinoamérica",🇺🇾 Uruguay — lista pública
+https://iptv-org.github.io/iptv/countries/uy.m3u
+#EXTINF:-1 tvg-id="" tvg-name="Venezuela" tvg-logo="https://flagcdn.com/w160/ve.png" group-title="🌎 Latinoamérica",🇻🇪 Venezuela — lista pública
+https://iptv-org.github.io/iptv/countries/ve.m3u
